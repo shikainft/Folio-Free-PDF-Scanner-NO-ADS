@@ -1,6 +1,6 @@
 # Folio mobile
 
-Folio is a free document scanner and editor for iPhone, iPad and Android. The Capacitor projects bundle the interface, fonts, PDF engine, conversion code and English and Portuguese OCR models. No Folio account or processing server is required.
+Folio is a free document scanner, converter and editor for iPhone, iPad and Android. The Capacitor projects bundle the interface, fonts, PDF engine, conversion code and English and Portuguese OCR models. No Folio account or processing server is required.
 
 ## Try it
 
