@@ -1,0 +1,59 @@
+.formatTabs{display:flex;padding:4px;gap:4px;background:var(--soft);border-radius:13px;margin:6px 0 16px}
+#dialog .formatTabs button{flex:1;min-height:40px;background:transparent;border:none}
+#dialog .formatTabs button[aria-pressed=true]{color:var(--blue);background:white;box-shadow:0 2px 6px #19377c15}
+.formatGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.formatGrid button{min-width:0;justify-content:start;padding:9px 10px}
+.formatGrid .tile{width:36px;height:36px;border-radius:10px}
+.formatGrid .tile svg{width:20px;height:20px}
+.convertRange small,.acceptLabel{color:var(--muted);font-size:.865rem;font-weight:450}
+.acceptLabel{text-align:center}
+#rangeIssue:empty{display:none}
+#rangeIssue{color:#ac2840;overflow-wrap:anywhere}
+#dialog.tableDialog{max-width:min(96vw,1000px);padding:22px}
+.tableDialog[open]{display:flex;flex-direction:column;max-height:94dvh}
+.tableDialog .meta{margin:0 0 10px}
+.tableTop{display:flex;gap:12px}
+.tableTop label{flex:1;min-width:0;margin:0 0 10px}
+.tableTop select{min-width:0;max-width:100%;text-overflow:ellipsis}
+.tableTools,.tableTools .row{display:flex;align-items:center;gap:14px}
+.tableTools{flex-wrap:wrap;margin:0 0 10px}
+.tableTools .check{margin:0;font-size:.875rem;gap:7px}
+.tableTools .row{margin-left:auto;gap:6px}
+#dialog .tableTools button{min-height:36px;padding:0 10px;font-size:.88rem;gap:5px}
+.tableTools button svg{height:16px;width:16px}
+#cells{overflow:auto;min-height:108px;max-height:49dvh;border:1px solid #d5dfef;border-radius:12px}
+#cells table{border-spacing:0;border-collapse:separate;width:100%;table-layout:auto;font-size:.93rem}
+#cells th,#cells td{padding:0;border-right:1px solid #dfe5f0;border-bottom:1px solid #dfe5f0}
+#cells th{background:#eff3fb;color:#445372;font-size:.835rem;font-weight:560;white-space:nowrap;position:sticky}
+#cells thead th{top:0;z-index:2}
+#cells tr th:first-child{min-width:64px;left:0;z-index:1}
+#cells thead tr th:first-child{z-index:3}
+#cells th button{width:27px;height:33px;vertical-align:middle;border:0;min-height:0;margin-left:4px}
+#cells th button:hover{background:#ffe5e9;color:#b71e3d}
+#cells th svg{width:14px;height:14px}
+#cells textarea{border:0;border-radius:0;display:block;width:100%;min-width:154px;height:41px;min-height:0;line-height:1.4;padding:9px 10px;resize:none;white-space:pre;scrollbar-width:thin;color:var(--ink);font-size:.925rem;font-weight:440}
+#cells td:first-of-type textarea{min-width:200px}
+#cells textarea:focus{outline:2px solid var(--blue);outline-offset:-2px;white-space:pre-wrap;height:78px}
+#cells .head textarea{background:#f6f9ff;font-weight:650;color:#28468e}
+.tableNav small,.tableSave .meta{font-size:.86rem;color:var(--muted);margin:0}
+.tableSave{margin-top:5px;border-top:1px solid var(--line);padding-top:12px}
+.tableSave button{flex:none}
+@media(max-width:680px){
+ #dialog.tableDialog{padding:13px;max-height:97dvh}
+ #dialog.tableDialog>.between:first-child{margin:0 0 4px}
+ .tableTop{gap:7px;flex-wrap:wrap}
+ .tableTop label{flex:1 1 36%;font-size:.85rem;gap:4px}
+ .tableTop select{padding-block:8px;font-size:.93rem}
+ .tableTools{gap:9px}
+ .tableTools .row{margin-left:0}
+ .tableTools .check{font-size:.82rem}
+ #cells textarea{font-size:1rem}
+ .tableSave .primary{padding:0 12px}
+ #dialog .tableSave{margin:0;padding-top:9px}
+ .tableSave .meta{font-size:.8rem}
+ .formatGrid button{gap:6px;font-size:.87rem;padding:8px}
+ .formatGrid .tile{width:30px;height:32px}
+}
+@media(max-height:610px){.tableDialog[open]{display:block}#cells{height:250px}}
+#tableSuggest:not([hidden]){display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;background:var(--soft);border-radius:10px;padding:2px 10px;margin-bottom:9px;font-size:.85rem}
+#dialog #tableSuggest button{font-size:.865rem;min-height:36px;padding:0 3px}

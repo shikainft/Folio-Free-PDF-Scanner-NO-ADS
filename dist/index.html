@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; font-src 'self' data: blob:; img-src 'self' data: blob:; media-src 'self' blob:; worker-src 'self' blob:; connect-src 'self' blob: data:; manifest-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-src 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<title>Folio · PDF Scanner</title>
+<link rel="manifest" href="app.webmanifest">
+<link rel="apple-touch-icon" href="app-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="logo.svg">
+<link rel="preload" href="lib/Inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="icons.js"></script>
+<script defer src="imaging.js"></script>
+<script defer src="quality.js"></script>
+<script defer src="capture.js"></script>
+<script defer src="samples.js"></script>
+<script defer src="paperwork.js"></script>
+<link rel="stylesheet" href="paperwork.css">
+<script defer src="workspace.js"></script>
+<script defer src="export.js"></script>
+<link rel="stylesheet" href="workspace.css">
+<link rel="stylesheet" href="formats.css">
+<script defer src="office.js"></script>
+<script defer src="tables.js"></script>
+<script defer src="formats.js"></script>
+<script defer src="slides.js"></script>
+<script defer src="convert.js"></script>
+<script defer src="word.js"></script>
+<link rel="stylesheet" href="smart.css">
+<script defer src="smart.js"></script>
+<link rel="stylesheet" href="edit.css">
+<script defer src="edit.js"></script>
+<link rel="stylesheet" href="find.css">
+<script defer src="find.js"></script>
+<script defer src="app.js"></script>
+<link rel="stylesheet" href="mobile.css">
+<script defer src="mobile.js"></script>
+</head>
+<body>
+<header><div class="top">
+<button class="brand plain" data-act="home"><img src="logo.svg" width="36" height="36" alt="">Folio</button>
+<nav aria-label="Main"><button class="plain" data-act="home"><i data-i="ScanLine"></i>Scanner</button><button class="plain" data-act="library"><i data-i="FolderOpen"></i>My documents</button></nav>
+<div class="utility"><button class="plain local" aria-label="On-device only" data-act="privacy"><i data-i="ShieldCheck"></i><span>On-device only</span></button><span class="divider"></span><button class="icon" data-act="help" aria-label="Help" title="Help"><i data-i="CircleHelp"></i></button><button class="icon" data-act="settings" aria-label="Settings" title="Settings"><i data-i="Settings"></i></button></div>
+</div></header>
+<main id="main"></main>
+<input type="file" id="pick" accept="image/*,application/pdf,.pdf" multiple hidden>
+<input type="file" id="snap" accept="image/*" capture="environment" hidden>
+<dialog id="dialog"></dialog>
+<dialog id="busy" aria-label="Processing"><div class="spinner"></div><strong id="status"></strong><p id="detail"></p></dialog>
+<div id="toast" role="status"></div>
+<div id="drop" hidden>Drop files to add pages</div>
+<noscript>Folio needs JavaScript to process documents in your browser.</noscript>
+</body></html>

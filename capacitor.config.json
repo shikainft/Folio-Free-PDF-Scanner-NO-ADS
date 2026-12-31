@@ -1,0 +1,12 @@
+{
+  "appId": "app.folio.scanner",
+  "appName": "Folio",
+  "webDir": "www",
+  "ios": {
+    "contentInset": "never"
+  },
+  "android": {
+    "allowMixedContent": false
+  },
+  "loggingBehavior": "none"
+}

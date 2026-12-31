@@ -1,0 +1,141 @@
+.tile.coral{background:#ffebee;color:#cd4257}
+.tile.amber{background:#fff3d3;color:#b5770d}
+.tools{gap:14px}
+.tool{padding:16px;min-height:80px;gap:12px}
+#controls .docActions{margin:12px 0 0;gap:7px}
+.docActions button{background:var(--soft);border:1px solid #dfe7fe;color:#2450cb;font-size:.885rem;padding:0 10px;min-height:42px}
+.docActions button:hover{background:#e2ebff}
+.docActions button.icon{width:43px}
+.docActions+.editBtns{margin-top:8px}
+.fromLibrary{max-height:36dvh;overflow:auto;margin:13px -4px;padding:0 4px}
+.fromLibrary h3{margin:4px 0 8px}
+.pickDoc{width:100%;margin-bottom:6px;justify-content:start;padding:8px 11px;text-align:left;gap:9px}
+.pickDoc img{width:35px;height:40px;object-fit:contain;background:#f3f5fc;border:1px solid var(--line);border-radius:4px}
+.pickDoc svg{width:17px}
+#dialog.markDialog{max-width:min(1120px,97vw);height:min(98dvh,1170px);max-height:98dvh;padding:14px 20px;overflow:hidden}
+.markDialog[open]{display:flex;flex-direction:column}
+.markDialog .between:first-child{margin:-1px 0 8px}
+#markTools{display:flex;justify-content:center;gap:7px;margin:0 0 12px}
+#dialog #markTools button{min-height:40px;padding:0 14px;gap:7px;font-size:.9rem}
+#markTools button[aria-pressed=true],.pageGrid button[aria-pressed=true]{color:var(--blue);background:var(--soft);border-color:#8baaff}
+#markTools svg{width:18px}
+#markArea{overflow:auto;display:flex;position:relative;background:#e8edf6;flex:1;min-height:0;border-radius:12px;overscroll-behavior:contain}
+#paper{position:relative;margin:auto;flex:none;user-select:none;box-shadow:0 3px 12px #192c462b;-webkit-user-select:none}
+#paper canvas{display:block;width:100%;height:100%;pointer-events:none}
+#selection{position:absolute;outline:2px solid #3165f9;outline-offset:2px;touch-action:none;cursor:move}
+#selection span{position:absolute;width:28px;height:28px;display:grid;place-items:center;bottom:-16px;right:-16px;cursor:nwse-resize;touch-action:none}
+#selection span:after{content:'';border-radius:50%;width:13px;height:13px;background:var(--blue);border:2px solid white;box-shadow:0 1px 5px #132c5150}
+#markBar{padding:4px 0;position:relative}
+#markBar .row{gap:2px}
+#markBar .row:nth-child(2){position:absolute;left:50%;transform:translateX(-50%)}
+#markBar span{font-size:.875rem;white-space:nowrap;min-width:36px;text-align:center;font-variant-numeric:tabular-nums}
+#markBar [data-act=deleteMark]{color:#cc3151}
+#markHint{margin:0 0 2px;color:var(--ink);font-weight:550}
+#copyNote{margin:0}
+.markBottom{border-top:1px solid var(--line);padding-top:10px}
+.markBottom .primary{flex:none}
+#markPrompt{display:grid;place-items:center;position:absolute;inset:0;background:#0d1e446b;border-radius:inherit;z-index:5;overflow:auto}
+#promptCard{background:white;border-radius:16px;box-shadow:0 10px 24px #192c4624;width:min(94%,480px);padding:20px}
+#promptCard .between:first-child{margin:0}
+#ink{width:100%;border:1px dashed #9bafde;border-radius:10px;touch-action:none;margin:12px 0;display:block;background:linear-gradient(transparent 78%,#c9d4e7 78%,#c9d4e7 calc(78% + 1px),transparent calc(78% + 1px)) #fafbff;cursor:crosshair}
+#shade{display:flex;gap:12px;padding:6px}
+#dialog #shade button{padding:0;border:none;width:26px;height:26px;min-height:0;border-radius:50%;border:2px solid white}
+#shade button[aria-pressed=true]{outline:2px solid var(--blue)}
+.loadingPage #markArea,.loadingPage #markTools,.loadingPage #markBar,.loadingPage .markBottom{pointer-events:none;opacity:.5}
+.pageGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-height:51dvh;overflow:auto;padding:2px}
+.pageGrid button{flex-direction:column;gap:6px;padding:8px 5px;font-size:.85rem;font-weight:600;background:#f8f9fd}
+.pageGrid button span{width:100%;height:124px;display:grid;place-items:center}
+.pageGrid img{width:90%;height:114px;object-fit:contain;filter:drop-shadow(0 1px 4px #12214a25)}
+.organizeBar{margin:12px 0 16px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.organizeBar .row{gap:2px}
+.organizeBar [data-act=orgRemove]{color:#cc3151}
+.cardSides{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.side{border:1px solid var(--line);border-radius:14px;padding:13px;min-width:0}
+.side strong{font-weight:580;font-size:.95rem}
+.cardArea{height:166px;margin:10px 0;background:#eef2fa;border:1px dashed #becce7;border-radius:9px;display:flex;align-items:center;justify-content:center}
+.cardArea svg{width:52px;height:52px;color:#99aacb;stroke-width:1.4}
+.cardArea canvas{max-width:96%;max-height:96%;object-fit:contain;box-shadow:0 2px 6px #18316f26}
+.sideBtns{display:flex;gap:6px;justify-content:space-evenly;flex-wrap:wrap}
+.sideBtns button{font-size:.82rem;padding:0 10px;gap:6px}
+.sideBtns svg{width:17px}
+@media(max-width:1050px){.tool{padding:13px;gap:9px}}
+@media(max-width:820px){
+ #dialog #markTools button{flex-direction:column;gap:3px;font-size:.78rem;padding:6px 12px}
+ #markTools{gap:5px}
+ .tools{gap:10px}
+ .tool{min-height:68px}
+}
+@media(max-width:700px){
+ .tool{padding:10px;gap:7px}
+ .tool>svg{display:none}
+ .docActions button{font-size:.85rem}
+ #dialog.markDialog{height:100dvh;max-height:100dvh;width:100%;max-width:100%;border-radius:0;padding:calc(8px + env(safe-area-inset-top)) 10px calc(11px + env(safe-area-inset-bottom))}
+ #dialog #markTools{justify-content:space-between;margin-bottom:8px;gap:2px}
+ #dialog #markTools button{font-size:.68rem;flex:1;padding:7px 3px;letter-spacing:-.03em;border-radius:8px;border-color:transparent;min-width:0}
+ #dialog #markTools button:nth-child(6){flex:1.37}
+ #dialog #markTools button:nth-child(7){flex:1.17}
+ #dialog #markTools button[aria-pressed=true]{border-color:#94b1fb}
+ #markBar .row{gap:0}
+ #markBar .icon{width:32px}
+ #markBar .row:nth-child(2){position:static;transform:none}
+ #markBar span{font-size:.8rem;min-width:25px}
+ #markBar{gap:1px}
+ #markHint{font-size:.82rem}
+ #copyNote{font-size:.755rem}
+ .markBottom{gap:7px}
+ .markBottom .primary{padding:0 13px;font-size:.86rem}
+ .markBottom .primary svg{display:none}
+ .pageGrid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .pageGrid button span{height:96px}.pageGrid img{height:90px}
+ .organizeBar .icon{width:32px}
+ .cardSides{gap:8px}
+ .side{padding:8px}
+ .cardArea{height:120px}
+ .sideBtns button:not(.icon){width:100%;font-size:.78rem;padding:0 4px}
+ .sideBtns button.icon{width:30px}
+}
+@media(max-width:420px){.tool{font-size:.82rem;padding:9px 7px}.tool .tile{width:32px}.organizeBar{gap:4px}}
+@media(max-width:365px){#markBar .icon{width:29px}#dialog #markTools button{font-size:.61rem}.tool{font-size:.76rem}.pageGrid{grid-template-columns:1fr 1fr}}
+@media(max-height:500px){#dialog.markDialog{overflow:auto}#markArea{min-height:260px}}
+#dialog .signTabs{display:flex;padding:4px;gap:6px;border-radius:12px;background:#edf2fc}
+#dialog .signTabs button{flex:1;background:transparent;min-height:39px;border:none}
+#dialog .signTabs button[aria-pressed=true]{color:var(--blue);background:white;box-shadow:0 2px 6px #19377c15}
+#dialog .inkChoices .row button{padding:0;width:27px;height:27px;min-height:0;border:2px solid white;outline-offset:0;border-radius:50%}
+.inkChoices button[aria-pressed=true]{outline:2px solid var(--blue)}
+#inkBlue{background:#163a9b}#inkBlack{background:#10131a}
+#dialog button[data-act=sampleCard]{margin:0 auto 15px;display:flex}
+#dialog #markPrompt{max-height:100%;overflow:auto}
+#markBar button[hidden]{display:none}
+/* Keep the sheet fixed while users switch tools and read placement hints. */
+@media(max-width:700px){
+ .markBottom{min-height:100px}
+ #markHint{font-size:.835rem}
+ #markBar .row:first-child{min-width:120px}
+ #paper{overscroll-behavior:contain}
+}
+@media(min-width:701px){.markBottom{min-height:68px}}
+
+@font-face{font-family:"Lora";src:url(lib/lora.ttf);font-display:swap}
+
+@font-face{font-family:"DM Mono";src:url(lib/dm-mono.ttf);font-display:swap}
+
+@font-face{font-family:"Nunito";src:url(lib/nunito.ttf);font-display:swap}
+
+@font-face{font-family:"Oswald";src:url(lib/oswald.ttf);font-display:swap}
+#penHistory{display:flex;gap:4px;margin-left:auto}
+#penHistory .icon{width:37px;height:37px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+#dialog .inkChoices{gap:9px}
+#dialog .inkChoices .link{padding:0;gap:5px}
+#dialog .inkChoices .link svg{height:16px;width:16px}
+#fontPicker{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:6px 0 12px}
+#dialog #fontPicker button{padding:0 3px;white-space:nowrap;letter-spacing:0;font-size:1rem;min-height:40px}
+#dialog #fontPicker button[aria-pressed=true]{color:var(--blue);background:var(--soft);border-color:#96b0ff}
+#dialog #fontPicker button[data-font="Caveat"]{font-size:1.28rem}
+#dialog #typed{font-size:1.24rem;letter-spacing:0}
+#promptCard .fontLabel{font-size:.875rem;font-weight:550}
+#dialog #markPrompt{align-items:safe center;padding-block:10px}
+.localConvert{display:flex;align-items:center;justify-content:center;gap:7px;color:var(--muted);font-size:.85rem;margin-top:16px}
+.localConvert svg{color:#168465;width:17px}
+#convertBody .fileRow{padding:12px;border-radius:12px;background:var(--bg)}
+#convertBody .check input{flex:none}
+@media(max-width:420px){#promptCard{padding:15px}#dialog #fontPicker button{font-size:.9rem}#dialog .inkChoices .row{gap:8px}}

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Keep this path in sync with native/device.mjs. -->
+    <cache-path name="folio_exports" path="folio-exports/" />
+    <!-- Capacitor's camera file picker stages captures under getExternalFilesDir(Pictures). -->
+    <external-files-path name="camera_captures" path="Pictures/" />
+</paths>

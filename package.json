@@ -1,0 +1,27 @@
+{
+  "name": "folio-mobile",
+  "description": "On-device PDF scanner and editor for iOS, Android and the web",
+  "version": "1.0.0",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "sync": "node scripts/bundle.mjs && cap sync",
+    "ios": "npm run sync && cap open ios",
+    "android": "npm run sync && cap open android",
+    "test": "node scripts/bundle.mjs && node --test tests/*.test.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.2",
+    "@capacitor/app": "^8.0.0",
+    "@capacitor/core": "8.7.2",
+    "@capacitor/filesystem": "^8.0.0",
+    "@capacitor/ios": "8.7.2",
+    "@capacitor/share": "^8.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "8.7.2",
+    "esbuild": "^0.25.12"
+  }
+}

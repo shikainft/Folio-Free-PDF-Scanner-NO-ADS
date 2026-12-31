@@ -1,0 +1,112 @@
+#controls .findOpen{margin-top:9px;min-height:40px;font-size:.88rem}
+.findOpen kbd{font:500 .77rem Inter;color:var(--muted);background:#f1f4fa;padding:2px 6px;border-radius:4px}
+#dialog .findInside{margin-left:auto}
+#dialog .findInside+.smartMini{margin-left:0}
+.findPanel{max-width:min(96vw,1150px);height:min(94dvh,925px);max-height:96dvh;padding:18px 22px 14px}
+.findPanel[open]{display:flex;flex-direction:column;overflow:hidden}
+.findPanel .findTitle:first-child{margin:0 0 14px}
+.findTitle h2,.findTitle span{display:flex;align-items:center;gap:8px;white-space:nowrap;flex:none}
+.findTitle h2 svg{color:var(--blue);width:23px;height:23px}
+.findTitle .ellipsis{display:block;color:var(--muted);font-size:.89rem;min-width:0;flex:0 1 auto;margin:0 auto 0 4px;max-width:60%}
+.findBody{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 370px;grid-template-rows:minmax(0,1fr);gap:22px;min-height:0}
+.findPreview,.findSide{min-height:0;min-width:0;display:flex;flex-direction:column}
+.findPreview{border:1px solid #dfe5ef;border-radius:14px;overflow:hidden;background:#e8edf5}
+.findView{display:flex;flex:1;min-height:0;overflow:auto;touch-action:none;overscroll-behavior:contain;scrollbar-width:thin;padding:12px;overflow-anchor:none}
+.findView.magnified{cursor:grab}
+.findPaper{position:relative;flex:none;user-select:none;margin:auto;box-shadow:0 2px 12px #16305820}
+.findPaper canvas{position:absolute;inset:0;width:100%;height:100%}
+.findMarks span{position:absolute;cursor:pointer;background:#ffdd325e;box-shadow:0 0 0 1.5px #efb812b3;border-radius:2px}
+.findMarks span.selectedHit{background:#ff953f69;box-shadow:0 0 0 2px #f17516,0 0 0 4px #ffffff90}
+.findNav{padding:7px 10px;background:white;gap:4px}
+.findNav .row,.findFoot .row{gap:4px}
+#findPage{font-size:.83rem;font-weight:550;white-space:nowrap}
+.findSide{overflow:auto;scrollbar-width:thin}
+.findControls{margin:1px 3px 0}
+.findPanel .findQuery{border:1px solid #d5dce9;border-radius:11px;padding:2px 4px 2px 11px;gap:1px;background:white}
+.findQuery>svg{color:var(--muted);margin-right:5px;width:18px}
+.findPanel input#findQuery{border:0;outline:none;padding:9px 5px}
+.findQuery:focus-within{box-shadow:0 0 0 2px #4273f9}
+.findPanel .findQuery .icon{width:32px;height:35px}
+.findPanel .findFeedback{margin:7px 0 10px;gap:6px;color:var(--muted);font-size:.85rem}
+.findFeedback .link{font-size:.85rem;min-height:26px}
+.findFeedback .link svg{width:15px}
+.findFilters{border-radius:11px;background:#f3f6fc;padding:12px;margin:0 0 12px}
+.findFilters label{font-size:.84rem;margin:0;gap:5px}
+.findFilters .row{gap:12px}
+.findFilters .row+.row{margin-top:10px;align-items:flex-end;gap:6px}
+.findPanel input#whichPages{padding:7px}
+.findPanel .findFilters button{min-height:36px;font-size:.81rem;padding:0 10px;white-space:nowrap}
+.findFilters small,.findInfo{font-size:.8rem;color:var(--muted)}
+.findInfo{padding:9px 2px 0}
+.replaceLine{gap:4px}
+.findPanel .replaceLine input{padding:10px 12px}
+.findActs{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:11px 0}
+.findPanel .findActs button{font-size:.89rem;gap:6px;padding:0 7px;min-height:41px}
+.findActs svg{width:17px}
+.findActs [data-act=blackAll]{color:#a5364b}
+.findActs [data-act=lightAll] svg{color:#b67714}
+.findStatus:not(:empty){border-radius:9px;background:#e4f7f0;color:#156551;font-size:.835rem;margin-bottom:9px;padding:7px 10px}
+.findResults{border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-height:94px;flex:1;overflow:auto;scrollbar-width:thin;padding:5px 0}
+.findPanel .findResult{display:flex;width:100%;text-align:left;justify-content:start;padding:9px 10px;border:1px solid transparent;color:#3a465e;font-size:.85rem;line-height:1.55;font-weight:460;overflow-wrap:anywhere}
+.findResult mark{background:#ffeb91;color:inherit;border-radius:3px}
+.findResult[aria-current=true]{background:var(--soft);border-color:#b9cdfc}
+.findResult[aria-current=true] mark{background:#ffc981}
+.findResult>span:first-child{background:#f1f4fa;border-radius:6px;min-width:28px;padding:3px 4px;text-align:center;flex:none;font-weight:600}
+.findResult[aria-current=true]>span:first-child{color:white;background:var(--blue)}
+.findEmpty{font-size:.88rem;color:var(--muted);padding:16px 7px}
+.findFoot{margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.findCount{font-size:.87rem;font-weight:500;color:var(--muted);margin-left:5px}
+.findMask{position:absolute;inset:0;display:grid;place-items:safe center;background:#15294766;z-index:5;overflow:auto;padding:12px}
+.findCard{background:white;border-radius:16px;padding:22px;width:min(100%,440px);box-shadow:0 10px 20px #17234925}
+.findCard h3{margin:0}
+.findFile{overflow-wrap:anywhere}
+.findStatus button.link{font-size:.84rem;margin-left:4px;text-decoration:underline;text-underline-offset:2px}
+.findRead{padding-top:8px;margin-top:8px;border-top:1px solid #dfe5f0}
+.findRead .link{font-size:.85rem;gap:6px}
+.findRead small{display:block}
+@media(min-width:701px){.editorEntries{grid-template-columns:1fr 1fr 1fr;gap:10px}.editorEntries .smartEntry{padding:13px 12px;gap:10px}.editorEntries .smartEntry small{font-size:.83rem;line-height:1.4}}
+.editorEntries .findEntry{background:linear-gradient(112deg,#f6f2ff,#fcfaff);border-color:#e8e0fd}
+.editorEntries .findEntry .tile,.editorEntries .findEntry>svg{color:#7754c7}
+@media(max-width:980px){
+ .findBody{grid-template-columns:minmax(0,1fr) 325px;gap:12px}
+ .findPanel{padding:12px}
+ .findNav{padding:6px}
+ .findNav .icon{width:31px;height:32px}
+ .findNav .row{gap:0}
+ .editorEntries .smartEntry>svg{display:none}
+}
+@media(max-width:730px){
+ .findPanel{height:100dvh;max-height:100dvh;max-width:100%;width:100%;border-radius:0;padding:calc(6px + env(safe-area-inset-top)) 12px calc(7px + env(safe-area-inset-bottom))}
+ .findPanel .findTitle:first-child{margin-bottom:5px}
+ .findTitle h2{font-size:1.06rem}
+ .findTitle .ellipsis{display:none}
+ .findBody{display:flex;flex-direction:column;gap:10px}
+ .findPreview{flex:1 1 43%;min-height:135px}
+ .findSide{flex:1 1 57%;padding-top:2px}
+ .findPanel .findFeedback{margin:4px 0}
+ .findNav{padding:3px 6px}
+ .findActs{margin:7px 0;gap:5px}
+ .findPanel .findActs button{min-height:36px;font-size:.84rem}
+ .findFoot{margin-top:5px;padding-top:6px;gap:5px}
+ .findPanel .findFoot button.primary{font-size:.85rem;min-height:40px;padding:0 13px}
+ .findCount{font-size:.8rem;margin-left:1px}
+ .findFoot .row{gap:0}
+ .findResults{min-height:105px;overflow:visible;flex:none}
+ .findInfo{padding-bottom:10px}
+ .findPanel .findResult{padding:6px 9px;min-height:42px}
+ .findNav .pageZoom button.icon{height:30px;width:30px;min-height:30px}
+ .findNav .pageZoom button[data-act=zFit]{min-height:30px}
+ .findNav .pageZoom svg{width:16px}
+ .findOpen kbd{display:none}
+}
+@media(max-width:700px){
+ .editorEntries{gap:8px;margin-top:12px}
+ .editorEntries .smartEntry{margin:0}
+ .editorEntries .findEntry{grid-column:span 2}
+ .editorEntries .findEntry>svg{display:block}
+ .editorEntries .findEntry strong{white-space:nowrap}
+ #dialog .findInside+.smartMini{font-size:0;gap:0}
+ #dialog .findInside+.smartMini svg{display:block;width:20px}
+}
+@media(max-width:365px){.findNav .pageZoom button.icon{width:25px}.findNav .icon{width:25px}.findFoot .icon{width:31px}.findCard{padding:15px}.findFilters{padding:8px}.findFilters .row{gap:6px}.findPanel .findFilters button{padding:0 7px}}
+@media(max-height:520px){.findPanel[open]{overflow:auto}.findBody{min-height:490px}}

@@ -1,0 +1,106 @@
+#extraTools{margin-top:14px}
+.shelfTop,.shelfFilters,#chosen{display:flex;gap:12px;align-items:center;margin:24px 0 16px}
+.shelfTop .search{flex:1;min-width:0;width:auto}
+.shelfTop select{width:auto;min-width:160px;height:48px}
+.shelfTop button{min-height:48px}
+.shelfFilters{margin:0 0 22px;gap:16px}
+#tagList,.fieldChips{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#tagList button,#dialog .fieldChips button{border-radius:24px;font-size:.86rem;min-height:35px;padding:0 14px;max-width:100%;overflow-wrap:anywhere;gap:6px}
+#tagList button svg{height:16px;width:16px}
+#tagList button[aria-pressed=true]{color:#2049c1;background:#e8efff;border-color:#c3d4ff}
+.shelfFilters .link{flex:none}
+.shelfDoc{position:relative;min-width:0}
+.shelfDoc .doc{border-radius:14px}
+.docButtons{position:absolute;top:10px;right:10px;display:flex;gap:5px}
+.docButtons button,.sequence{border:1px solid #dfe6f2;background:#ffffffef;border-radius:10px;width:35px;height:35px;box-shadow:0 1px 5px #132a570d}
+.docButtons button:hover{background:#fff}
+.docButtons svg{height:17px;width:17px}
+.docButtons [aria-pressed=true] svg{color:#b16b00;fill:#ffce5c}
+.docTags{display:flex;gap:5px;flex-wrap:wrap;margin:8px 0 0}
+.docTags span{padding:3px 10px;border-radius:6px;font-size:.79rem;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:#e6ecf9;color:#43577f}
+.searchMatch{font-size:.865rem;line-height:1.55;overflow-wrap:anywhere;margin:9px 3px;color:#425274}
+.sequence{position:absolute;display:grid;place-items:center;right:12px;top:12px;font-weight:650;pointer-events:none;color:var(--blue)}
+.selectedDoc .doc{outline:2px solid var(--blue);outline-offset:-2px}
+.selectedDoc .sequence{background:var(--blue);border-color:var(--blue);color:white}
+#chosen{background:var(--soft);border:1px solid #d6e0fd;border-radius:13px;font-size:.925rem;color:#364f88;padding:9px 14px;justify-content:space-between;position:sticky;top:8px;z-index:3;box-shadow:0 2px 6px #1529590b}
+#chosen button{flex:none}
+#mergeOrder,.detailList{max-height:34dvh;overflow-y:auto}
+#quickFields{padding:0 0 14px}
+#quickFields strong{font-size:.87rem;font-weight:550}
+#quickFields .link{font-size:.86rem}
+#quickFields .fieldChips{max-height:120px;overflow:auto}
+#dialog .fieldChips button{background:var(--soft);color:#3453a0;border-color:transparent;font-size:.8rem;padding:5px 10px;min-height:32px}
+#dialog .fieldChips button:hover{border-color:#9caff3}
+.detailRow{padding:8px 6px 8px 11px;background:var(--bg);border-radius:12px;margin:6px 0;gap:3px}
+.detailRow .plain{display:grid;text-align:left;justify-content:stretch;gap:1px}
+.detailRow strong{font-weight:550}
+.detailRow svg{width:17px}
+#fieldCreate label{margin:12px 0}
+#fieldCreate [role=status]{display:block;margin:0 0 12px;color:#536783;font-size:.84rem}
+#fieldCreate [type=submit]{padding:0 12px}
+#dialog.exportDialog{max-width:min(94vw,900px);padding:22px 26px}
+.exportDialog[open]{display:flex;flex-direction:column;overflow:hidden}
+#dialog.exportDialog>.between:first-child{margin-bottom:14px}
+#outputSettings{display:grid;grid-template-columns:1fr 1fr;gap:26px;min-height:0;align-items:stretch}
+.proofPanel{border-radius:14px;overflow:hidden;display:flex;flex-direction:column;min-width:0;min-height:0;background:#f6f8fc;border:1px solid #e1e6ef}
+.proofStage{display:flex;align-items:center;justify-content:center;flex:1;background:#e8edf5;min-height:0;padding:20px;position:relative}
+.proofPanel .between{padding:3px 12px}
+#proof{max-width:calc(100% - 38px);max-height:calc(100% - 38px);position:absolute;background:white;box-shadow:0 2px 10px #14223f24}
+#exportFields{max-height:65dvh;min-height:0;overflow:auto;overflow-wrap:anywhere;padding:3px 9px 4px 3px;scrollbar-width:thin}
+#exportFields label{margin:0 0 13px;font-size:.885rem}
+#exportFields .check{min-height:48px;margin:0;gap:10px}
+#exportFields .row{align-items:flex-start}
+.optionLine{border-top:1px solid var(--line)}
+#waterOpts .fieldChips{margin:-3px 0 12px;gap:6px}
+#waterOpts p{font-size:.84rem;margin:10px 0 15px}
+#exportFields input[type=range]{margin:0}
+.outputFoot{margin:18px 0 0;padding-top:16px;border-top:1px solid var(--line)}
+.outputFoot button{flex:none}
+#exportInfo.fieldError{color:#b32240}
+@media(max-width:820px){
+ #outputSettings{grid-template-columns: .82fr 1fr;gap:14px}
+ .shelfTop{flex-wrap:wrap}
+ .shelfTop .search{flex-basis:100%}
+ .shelfTop button,.shelfTop select{flex:1}
+}
+@media(max-width:700px){
+ #extraTools{margin-top:10px}
+ #dialog.exportDialog{padding:12px 14px 14px;border-radius:19px;max-height:95dvh}
+ #dialog.exportDialog>.between:first-child{margin:0 0 6px}
+ #outputSettings{display:flex;flex-direction:column;gap:10px}
+ .proofPanel{height:clamp(128px,28dvh,276px);flex:none;position:relative}
+ .proofPanel .between{position:absolute;inset:0;padding:0 5px;pointer-events:none}
+ .proofPanel button{pointer-events:auto;background:white;width:32px;height:32px}
+ #proofNumber{position:absolute;bottom:5px;right:8px;font-size:.71rem;background:#fff;padding:3px 7px;border-radius:10px}
+ #proof{max-height:calc(100% - 18px);max-width:calc(100% - 88px)}
+ #exportFields{max-height:none;min-height:0;padding-right:4px}
+ #exportFields label{margin:0 0 9px}
+ .outputFoot{margin-top:9px;padding-top:10px}
+ .outputFoot button{padding-inline:13px}
+ #exportInfo{font-size:.82rem}
+ #tagList{flex-wrap:nowrap;overflow:auto;padding:3px 0;width:100%}
+ #tagList button{flex:none;white-space:nowrap;font-size:.83rem;padding-inline:12px;overflow:hidden}
+ .shelfFilters{flex-wrap:wrap;gap:12px}
+ .shelfTop .search input{font-size:.93rem}
+ .shelfTop button,.shelfTop select{font-size:.84rem;min-width:0;padding-left:9px}
+ .shelfTop button{padding-right:9px;white-space:nowrap;gap:6px}
+ .shelfTop button svg{width:17px}
+ .docButtons{top:5px;right:5px;gap:3px}
+ .docButtons button{width:31px;height:31px}
+ .shelfDoc .cover img{height:72%;align-self:end;margin-bottom:5px}
+ .shelfDoc .docText{padding:10px}
+ .shelfDoc .docText small{white-space:normal}
+ #chosen{font-size:.835rem;padding:8px}
+ #chosen button{font-size:.835rem;padding-inline:8px;gap:4px}
+}
+@media(max-height:500px){
+ .exportDialog[open]{overflow:auto}
+ #outputSettings{display:flex;flex-direction:column}
+ #exportFields{overflow:visible}
+ .proofPanel{min-height:200px}
+}
+#exportFields label .between,#quickFields .between{margin:0}
+#exportFields{min-width:0;overflow-x:hidden}
+#exportFields label:not(.check){grid-template-columns:minmax(0,1fr)}
+#exportFields input[type=range]{min-width:0}
+#exportFields .check input{flex:none}
